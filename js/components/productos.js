@@ -5,7 +5,7 @@ export const products = [
     desc: 'Personalizadas en rollo, catálogo completo de troqueles y medidas en stock.',
     img: 'etiquetas.jpg',
     stockImg: 'etiquetas-stock.jpg',
-    stockTag: 'Envasado y rotulado'
+    stockTag: 'Etiquetas EMPAQ'
   },
   {
     key: 'stretch',
@@ -13,7 +13,7 @@ export const products = [
     desc: 'Film estirable manual de 3 capas y preestirado ecológico para paletizar cargas.',
     img: 'stretch.jpg',
     stockImg: 'stretch-stock.jpg',
-    stockTag: 'Paletizado en almacén'
+    stockTag: 'Strech Film'
   },
   {
     key: 'cintas',
@@ -21,7 +21,7 @@ export const products = [
     desc: 'Transparentes, avana café, masking tape general y automotriz, y ducto gris.',
     img: 'cintas.jpg',
     stockImg: 'cintas-stock.jpg',
-    stockTag: 'Sellado de cajas'
+    stockTag: 'Cintas adhesivas'
   },
   {
     key: 'papel-pos',
@@ -29,7 +29,7 @@ export const products = [
     desc: 'Rollos químicos autocopiantes (2 y 3 copias), bond y papel impreso para cajas.',
     img: 'papel-pos.jpg',
     stockImg: 'papel-pos-stock.jpg',
-    stockTag: 'Puntos de venta'
+    stockTag: 'Rollos POS y térmicos'
   },
   {
     key: 'impresoras',
@@ -37,7 +37,7 @@ export const products = [
     desc: 'Equipos térmicos directos y de transferencia TSC y Zebra, industriales y portátiles.',
     img: 'impresoras.jpg',
     stockImg: 'impresoras-stock.jpg',
-    stockTag: 'Impresión térmica'
+    stockTag: 'Impresoras TSC'
   },
   {
     key: 'ribbons',
@@ -45,7 +45,7 @@ export const products = [
     desc: 'Consumibles en cera, resina y cera/resina en bobina con mandril estándar.',
     img: 'ribbons.jpg',
     stockImg: 'ribbons-stock.jpg',
-    stockTag: 'Transferencia térmica'
+    stockTag: 'Ribbons EMPAQ'
   }
 ];
 

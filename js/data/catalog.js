@@ -5,8 +5,8 @@ export const catalogData = {
     subtitle: 'Fabricante y convertidor en San Pedro Sula. Troquelado libre y medidas en stock.',
     heroBadge: 'Personalizadas y en stock',
     stockImage: './assets/stock/etiquetas-stock.jpg',
-    stockCaption: 'Etiquetado comercial y personalizado para botellas, envases de producto y trazabilidad logística.',
-    stockTag: 'Envasado y logística',
+    stockCaption: 'Fabricación y troquelado de etiquetas adhesivas personalizadas en bobina, colores, promocionales y códigos de barras.',
+    stockTag: 'Troquelado y etiquetas EMPAQ',
     sections: [
       {
         title: 'Troqueles Disponibles (Convertidores de Etiquetas)',
@@ -66,8 +66,8 @@ export const catalogData = {
     subtitle: 'Soluciones de embalaje para fijar, resguardar y transportar cargas de forma segura.',
     heroBadge: 'Uso industrial y manual',
     stockImage: './assets/stock/stretch-stock.jpg',
-    stockCaption: 'Paletizado seguro de cajas y carga industrial sobre pallets en centros de distribución y bodega.',
-    stockTag: 'Paletizado y protección de carga',
+    stockCaption: 'Película stretch film manual de 3 capas y preestirado ecológico para paletizado y resguardo seguro de carga.',
+    stockTag: 'Strech Film de alta resistencia',
     sections: [
       {
         title: 'Film Estirable Manual (3 Capas)',
@@ -96,8 +96,8 @@ export const catalogData = {
     subtitle: 'Variedad de adhesivos para cerrado de cajas, procesos industriales, pintura y aislamiento.',
     heroBadge: 'Medidas estándar y personalizadas',
     stockImage: './assets/stock/cintas-stock.jpg',
-    stockCaption: 'Sellado rápido y seguro de cajas de cartón corrugado para despachos y almacenamiento.',
-    stockTag: 'Embalaje y sellado de cajas',
+    stockCaption: 'Cintas adhesivas transparentes, avana, masking tape y personalizadas de alta adhesión para embalaje y cerrado seguro de cajas.',
+    stockTag: 'Cintas adhesivas de empaque',
     sections: [
       {
         title: 'Cintas Adhesivas Transparentes y Avana (Café)',
@@ -133,8 +133,8 @@ export const catalogData = {
     subtitle: 'Rollos para puntos de venta, facturación fiscal, cajas registradoras y calculadoras.',
     heroBadge: 'Químico, bond e impreso',
     stockImage: './assets/stock/papel-pos-stock.jpg',
-    stockCaption: 'Facturación continua en puntos de venta, cajas registradoras, gasolineras, farmacias y comercios.',
-    stockTag: 'Puntos de venta y facturación',
+    stockCaption: 'Variedad de rollos en papel térmico, químico autocopiante y bond para puntos de venta, cajas y facturación fiscal.',
+    stockTag: 'Rollos de papel POS y térmico',
     sections: [
       {
         title: 'Rollo de Papel Químico (Autocopiante)',
@@ -162,8 +162,8 @@ export const catalogData = {
     subtitle: 'Equipos profesionales para logística, manufactura, retail, salud y distribución.',
     heroBadge: 'Marcas líderes: TSC y Zebra',
     stockImage: './assets/stock/impresoras-stock.jpg',
-    stockCaption: 'Impresión térmica industrial y de escritorio para códigos de barras, rutas de entrega y trazabilidad.',
-    stockTag: 'Equipamiento térmico e industrial',
+    stockCaption: 'Impresoras térmicas TSC y Zebra para etiquetas personalizadas, códigos de barras y trazabilidad logística.',
+    stockTag: 'Impresoras térmicas TSC',
     sections: [
       {
         title: 'Impresoras Industriales de Alto Rendimiento',
@@ -188,8 +188,8 @@ export const catalogData = {
     subtitle: 'Consumibles de transferencia térmica de alta durabilidad para impresión de códigos de barras.',
     heroBadge: 'Cera, Resina y Cera/Resina',
     stockImage: './assets/stock/ribbons-stock.jpg',
-    stockCaption: 'Consumibles de transferencia térmica para impresión nítida, de larga duración y resistencia al calor.',
-    stockTag: 'Transferencia térmica duradera',
+    stockCaption: 'Ribbons térmicos EMPAQ en cera, resina y cera/resina (110mm x 300m) para impresión nítida y duradera.',
+    stockTag: 'Ribbons térmicos EMPAQ',
     sections: [
       {
         title: 'Ribbon de Cera',

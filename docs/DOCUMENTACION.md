@@ -33,7 +33,7 @@ Landing page estática, responsive y modular de EMPAQ, proveedor de etiquetas, e
 - `js/whatsapp.js`: enlaces `wa.me` y mensajes por producto.
 - `js/animaciones.js`: entradas al hacer scroll con IntersectionObserver.
 - `assets/logos/`: símbolo original suministrado por el cliente.
-- `assets/productos/`: fotografías limpias de producto en fondo blanco.
+- `assets/productos/`: fotografías limpias y de producto (incluyendo la foto oficial de la impresora TSC con etiquetas EMPAQ).
 - `assets/stock/`: fotografías comerciales de stock que muestran cada producto en aplicación real (almacén, sellado de cajas, etiquetado de envases, POS, impresión térmica).
 - `assets/banners/`: imágenes de portada y CTA.
 
@@ -45,7 +45,7 @@ Landing page estática, responsive y modular de EMPAQ, proveedor de etiquetas, e
 5. El usuario navega por anclas internas y solicita cotización mediante `https://wa.me/50499043670?text=...`.
 
 ## Diseño responsive
-- Escritorio: navegación horizontal, hero de dos columnas, seis categorías y cinco productos por fila.
+- Escritorio: navegación horizontal, hero inspirado fielmente en diseño de vanguardia con tarjeta envolvente, corte superior curvado en la fotografía, botón píldora con icono circular de flecha, avatares de prueba social y cuadrícula unificada de productos.
 - Tablet: menú compacto y cuadrículas de tres columnas.
 - Celular: hero apilado, dos columnas para productos y categorías, botones de ancho completo y footer vertical.
 - Probar al menos 375, 768, 1024 y 1440 px.

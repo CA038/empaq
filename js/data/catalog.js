@@ -73,17 +73,12 @@ export const catalogData = {
         title: 'Film Estirable Manual (3 Capas)',
         description: 'Elaborado en polietileno tricapa de alta elasticidad y excelente memoria elástica. Desenrollado suave y silencioso para proteger tus palets de suciedad y humedad.',
         specs: [
-          { label: 'Medida 1', value: '18" × 1500 pies' },
-          { label: 'Medida 2', value: '18" × 1200 pies' },
-          { label: 'Medida 3', value: '18" × 1000 pies' }
+          { label: 'Medida disponible', value: '18" × 1,500 pies' }
         ]
       },
       {
         title: 'Film Preestirado Manual Ecológico',
-        description: 'Plástico de embalar pretensado de fábrica. Permite paletizar más rápido y con menor esfuerzo físico, generando 2 veces menos residuos y reduciendo el consumo de plástico.',
-        specs: [
-          { label: 'Medida especial', value: '18" × 2000 pies PRESTIRADO' }
-        ]
+        description: 'Plástico de embalar pretensado de fábrica. Permite paletizar más rápido y con menor esfuerzo físico, generando 2 veces menos residuos y reduciendo el consumo de plástico.'
       },
       {
         title: 'Fleje y Accesorios para Paletizar',
@@ -93,7 +88,7 @@ export const catalogData = {
   },
   cintas: {
     title: 'Cintas Adhesivas y Materiales de Empaque',
-    subtitle: 'Variedad de adhesivos para cerrado de cajas, procesos industriales, pintura y aislamiento.',
+    subtitle: 'Variedad de adhesivos para cerrado de cajas, procesos industriales y pintura.',
     heroBadge: 'Medidas estándar y personalizadas',
     stockImage: './assets/stock/cintas-stock.jpg',
     stockCaption: 'Cintas adhesivas transparentes, avana, masking tape y personalizadas de alta adhesión para embalaje y cerrado seguro de cajas.',
@@ -116,26 +111,26 @@ export const catalogData = {
         ]
       },
       {
-        title: 'Cintas Ducto Tela Gris',
-        description: 'Cinta ducto de tela con adhesivo caucho de máxima resistencia ante la humedad. Indicada para aislamiento en aire acondicionado y reparaciones industriales.',
-        sizes: [
-          '2" × 10 yds', '2" × 40 yds'
-        ]
-      },
-      {
         title: 'Cintas Personalizadas con tu Logo',
         description: 'Impresas con la marca de tu empresa, logotipo o textos de seguridad como "Frágil" y sellos de garantía.'
       }
     ]
   },
   'papel-pos': {
-    title: 'Papel POS y Rollos Térmicos',
-    subtitle: 'Rollos para puntos de venta, facturación fiscal, cajas registradoras y calculadoras.',
-    heroBadge: 'Químico, bond e impreso',
-    stockImage: './assets/stock/papel-pos-stock.jpg',
-    stockCaption: 'Variedad de rollos en papel térmico, químico autocopiante y bond para puntos de venta, cajas y facturación fiscal.',
-    stockTag: 'Rollos de papel POS y térmico',
+    title: 'Papel Térmico y Rollos POS',
+    subtitle: 'Papel térmico, rollos químicos autocopiantes y rollos personalizados para puntos de venta, facturación fiscal y cajas registradoras.',
+    heroBadge: 'Térmico, químico y personalizado',
+    stockImage: './assets/stock/papel-pos-stock.jpg?v=2.9',
+    stockCaption: 'Papel térmico, rollos químicos autocopiantes y rollos personalizados para puntos de venta, cajas y facturación fiscal.',
+    stockTag: 'Papel térmico y rollos POS',
     sections: [
+      {
+        title: 'Rollo de Papel Térmico',
+        description: 'Papel térmico de alta sensibilidad y nitidez de impresión, sin necesidad de tinta ni ribbon. Ideal para impresoras de recibos POS, facturación fiscal, datáfonos y puntos de venta.',
+        sizes: [
+          '80 mm × 80 mm', '80 mm × 70 mm', '57 mm × 40 mm', '57 mm × 50 mm'
+        ]
+      },
       {
         title: 'Rollo de Papel Químico (Autocopiante)',
         description: 'Excelente transferencia de copia desde la cara original sin papel carbón. Para gasolineras, farmacias, restaurantes y comercios.',
@@ -145,25 +140,25 @@ export const catalogData = {
         ]
       },
       {
+        title: 'Rollos Personalizados (POS Impreso)',
+        description: 'Rollos personalizados con tu logotipo al reverso o al frente, políticas de devolución o avisos comerciales.'
+      },
+      {
         title: 'Rollo de Papel Bond',
         description: 'Papel blanco de primera calidad para cajas registradoras, calculadoras y sumadoras de oficina.',
         sizes: [
           '57 mm × 32 m', '70 mm × 42 m', '76 mm × 42 m', '76 mm × 64 m'
         ]
-      },
-      {
-        title: 'Rollo de Papel POS Impreso',
-        description: 'Rollos personalizados con tu logotipo al reverso o al frente, políticas de devolución o avisos comerciales.'
       }
     ]
   },
   impresoras: {
     title: 'Impresoras de Etiquetas y Código de Barras',
     subtitle: 'Equipos profesionales para logística, manufactura, retail, salud y distribución.',
-    heroBadge: 'Marcas líderes: TSC y Zebra',
+    heroBadge: 'Industriales y de escritorio',
     stockImage: './assets/stock/impresoras-stock.jpg',
-    stockCaption: 'Impresoras térmicas TSC y Zebra para etiquetas personalizadas, códigos de barras y trazabilidad logística.',
-    stockTag: 'Impresoras térmicas TSC',
+    stockCaption: 'Impresoras térmicas para etiquetas personalizadas, códigos de barras y trazabilidad logística.',
+    stockTag: 'Impresoras térmicas',
     sections: [
       {
         title: 'Impresoras Industriales de Alto Rendimiento',
@@ -172,10 +167,6 @@ export const catalogData = {
       {
         title: 'Impresoras de Escritorio Compactas',
         description: 'Equipos compactos de transferencia térmica y térmico directo para tiendas, oficinas, clínicas y laboratorios.'
-      },
-      {
-        title: 'Impresoras Portátiles y Móviles',
-        description: 'Equipos ligeros para trabajo en campo, emisión de etiquetas de picking, envíos y cobranza en ruta.'
       },
       {
         title: 'Tecnologías y Repuestos',

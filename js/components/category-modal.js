@@ -1,4 +1,4 @@
-import { catalogData } from '../data/catalog.js';
+import { catalogData } from '../data/catalog.js?v=3.0';
 
 export function categoryModal() {
   return `<!-- Ventana emergente para explorar todo el catálogo de cada categoría -->

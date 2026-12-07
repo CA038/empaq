@@ -1,10 +1,10 @@
 import {header} from './components/header.js';
-import {hero} from './components/hero.js';
+import {hero} from './components/hero.js?v=2.5';
 import {beneficios} from './components/beneficios.js';
-import {productos} from './components/productos.js';
-import {contacto} from './components/contacto.js';
-import {footer} from './components/footer.js';
-import {categoryModal, initCategoryModal} from './components/category-modal.js';
+import {productos} from './components/productos.js?v=3.1';
+import {contacto} from './components/contacto.js?v=3.2';
+import {footer} from './components/footer.js?v=2.9';
+import {categoryModal, initCategoryModal} from './components/category-modal.js?v=3.0';
 import {initMenu} from './menu.js';
 import {initWhatsApp} from './whatsapp.js';
 import {initAnimations} from './animaciones.js';
@@ -22,6 +22,6 @@ initCategoryModal();
 // Los iconos se dibujan desde Lucide, sin añadir imágenes decorativas innecesarias.
 const script = document.createElement('script');
 script.src = 'https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js';
-script.onload = () => window.lucide?.createIcons({attrs: {'stroke-width': 1.8}});
+script.onload = () => window.lucide?.createIcons({ attrs: { 'stroke-width': 1.8 } });
 script.onerror = () => console.warn('No se pudo cargar Lucide; la navegación y los enlaces siguen funcionando.');
 document.head.appendChild(script);

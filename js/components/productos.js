@@ -1,8 +1,8 @@
 export const products = [
   {
     key: 'etiquetas',
-    name: 'Etiquetas y Troqueles',
-    desc: 'Personalizadas en rollo, catálogo completo de troqueles y medidas en stock.',
+    name: 'Etiquetas Adhesivas',
+    desc: 'Personalizadas en rollo, catálogo completo de medidas en stock.',
     img: 'etiquetas.jpg',
     stockImg: 'etiquetas-stock.jpg',
     stockTag: 'Etiquetas EMPAQ'
@@ -18,31 +18,31 @@ export const products = [
   {
     key: 'cintas',
     name: 'Cintas de Empaque',
-    desc: 'Transparentes, avana café, masking tape general y automotriz, y ducto gris.',
+    desc: 'Transparentes, avana café, masking tape general y automotriz.',
     img: 'cintas.jpg',
     stockImg: 'cintas-stock.jpg',
     stockTag: 'Cintas adhesivas'
   },
   {
     key: 'papel-pos',
-    name: 'Papel POS y Térmico',
-    desc: 'Rollos químicos autocopiantes (2 y 3 copias), bond y papel impreso para cajas.',
-    img: 'papel-pos.jpg',
-    stockImg: 'papel-pos-stock.jpg',
-    stockTag: 'Rollos POS y térmicos'
+    name: 'Papel Térmico y POS',
+    desc: 'Papel térmico, rollos químicos autocopiantes (2 y 3 copias) y rollos personalizados para cajas.',
+    img: 'papel-pos.jpg?v=2.9',
+    stockImg: 'papel-pos-stock.jpg?v=2.9',
+    stockTag: 'Papel térmico y POS'
   },
   {
     key: 'impresoras',
     name: 'Impresoras de Etiquetas',
-    desc: 'Equipos térmicos directos y de transferencia TSC y Zebra, industriales y portátiles.',
+    desc: 'Equipos térmicos directos y de transferencia, industriales y de escritorio.',
     img: 'impresoras.jpg',
     stockImg: 'impresoras-stock.jpg',
-    stockTag: 'Impresoras TSC'
+    stockTag: 'Impresoras térmicas'
   },
   {
     key: 'ribbons',
     name: 'Ribbons Térmicos',
-    desc: 'Consumibles en cera, resina y cera/resina en bobina con mandril estándar.',
+    desc: 'Ribbons térmicos para impresoras de etiquetas en bobina con mandril estándar.',
     img: 'ribbons.jpg',
     stockImg: 'ribbons-stock.jpg',
     stockTag: 'Ribbons EMPAQ'

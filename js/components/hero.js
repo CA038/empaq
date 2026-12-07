@@ -5,12 +5,10 @@ export function hero() {
       <div class="hero-frame reveal">
         <div class="hero-content">
           <h1 id="hero-title" class="hero-heading">
-            Etiquetas, Empaque<br>
-            y Suministros<br>
-            para <span class="hero-accent">tu Negocio</span>
+            Fabricante de etiquetas adhesivas para la <span class="hero-accent">industria y el comercio</span>
           </h1>
           <p class="hero-subheading">
-            Fabricante y convertidor líder en San Pedro Sula. Soluciones de alto rendimiento en troqueles, strech film, cintas y suministros industriales.
+            Convertidor líder en soluciones de alto rendimiento en stretch film, cintas y suministros industriales.
           </p>
           <div class="hero-cta-wrapper">
             <a href="#" class="hero-pill-btn whatsapp-link" target="_blank" rel="noopener noreferrer">

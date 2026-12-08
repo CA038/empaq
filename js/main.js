@@ -1,13 +1,13 @@
-import {header} from './components/header.js';
-import {hero} from './components/hero.js?v=2.5';
-import {beneficios} from './components/beneficios.js';
-import {productos} from './components/productos.js?v=3.1';
-import {contacto} from './components/contacto.js?v=3.2';
-import {footer} from './components/footer.js?v=2.9';
-import {categoryModal, initCategoryModal} from './components/category-modal.js?v=3.0';
-import {initMenu} from './menu.js';
-import {initWhatsApp} from './whatsapp.js';
-import {initAnimations} from './animaciones.js';
+import { header } from './components/header.js';
+import { hero } from './components/hero.js?v=3.7';
+import { beneficios } from './components/beneficios.js';
+import { productos } from './components/productos.js?v=3.1';
+import { contacto } from './components/contacto.js?v=3.2';
+import { footer } from './components/footer.js?v=2.9';
+import { categoryModal, initCategoryModal } from './components/category-modal.js?v=3.0';
+import { initMenu } from './menu.js';
+import { initWhatsApp } from './whatsapp.js';
+import { initAnimations } from './animaciones.js';
 
 // Este archivo reúne las secciones y activa las funciones de la página.
 document.querySelector('#app').innerHTML = [

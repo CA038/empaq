@@ -1,15 +1,24 @@
 export function hero() {
-  return `<!-- Portada principal inspirada en diseño de vanguardia con tarjeta envolvente y corte orgánico -->
+  return `<!-- Portada principal de ancho completo con foto panorámica y etiquetas visibles -->
   <main id="contenido"><section class="hero" aria-labelledby="hero-title">
-    <div class="container">
-      <div class="hero-frame reveal">
+    <div class="hero-frame reveal">
+      <div class="hero-image-pane" aria-label="Gama de etiquetas personalizadas EMPAQ">
+        <img src="./assets/banners/portada%20pagina%20web%20empaq.png?v=3.7" alt="Rollos de etiquetas personalizadas EMPAQ, impresora térmica, cintas y película stretch" fetchpriority="high" width="1584" height="672">
+      </div>
+      <div class="container hero-container">
         <div class="hero-content">
           <h1 id="hero-title" class="hero-heading">
             Fabricante de etiquetas adhesivas para la <span class="hero-accent">industria y el comercio</span>
           </h1>
           <p class="hero-subheading">
-            Convertidor líder en soluciones de alto rendimiento en stretch film, cintas y suministros industriales.
+            Fabricamos etiquetas adhesivas personalizadas en rollo para alimentos, lácteos, bebidas, textiles, logística e industria.
           </p>
+          <ul class="hero-benefits" aria-label="Beneficios principales">
+            <li><i data-lucide="check-circle-2"></i><span>Impresión personalizada</span></li>
+            <li><i data-lucide="check-circle-2"></i><span>Entregas a nivel nacional</span></li>
+            <li><i data-lucide="check-circle-2"></i><span>Etiquetas térmicas y a color</span></li>
+            <li><i data-lucide="check-circle-2"></i><span>Producción rápida</span></li>
+          </ul>
           <div class="hero-cta-wrapper">
             <a href="#" class="hero-pill-btn whatsapp-link" target="_blank" rel="noopener noreferrer">
               <span>Solicita tu cotización</span>
@@ -24,14 +33,10 @@ export function hero() {
               <img src="./assets/avatars/avatar-4.svg" alt="" class="avatar-item" width="34" height="34">
             </div>
             <div class="proof-caption">
-              <strong>Más de 500 empresas</strong>
-              <span>ya eligen a EMPAQ en Honduras</span>
+              <strong>+500 empresas</strong>
+              <span>confían en nuestras etiquetas personalizadas</span>
             </div>
           </div>
-        </div>
-
-        <div class="hero-image-pane" aria-label="Gama de productos EMPAQ">
-          <img src="./assets/banners/hero-productos.jpg" alt="Suministros industriales EMPAQ: impresoras, etiquetas, cintas, ribbons y film" fetchpriority="high" width="1024" height="341">
         </div>
       </div>
     </div>

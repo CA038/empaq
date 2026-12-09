@@ -18,7 +18,7 @@ export const products = [
   {
     key: 'cintas',
     name: 'Cintas de Empaque',
-    desc: 'Transparentes, avana café, masking tape general y automotriz.',
+    desc: 'Transparentes y avana café.',
     img: 'cintas.jpg',
     stockImg: 'cintas-stock.jpg',
     stockTag: 'Cintas adhesivas'
@@ -26,7 +26,7 @@ export const products = [
   {
     key: 'papel-pos',
     name: 'Papel Térmico y POS',
-    desc: 'Papel térmico, rollos químicos autocopiantes (2 y 3 copias) y rollos personalizados para cajas.',
+    desc: 'Papel térmico, rollos químicos autocopiantes (2 y 3 copias) y rollos personalizados.',
     img: 'papel-pos.jpg?v=2.9',
     stockImg: 'papel-pos-stock.jpg?v=2.9',
     stockTag: 'Papel térmico y POS'
@@ -42,7 +42,7 @@ export const products = [
   {
     key: 'ribbons',
     name: 'Ribbons Térmicos',
-    desc: 'Ribbons térmicos para impresoras de etiquetas en bobina con mandril estándar.',
+    desc: 'Ribbons térmicos para impresoras de etiquetas.',
     img: 'ribbons.jpg',
     stockImg: 'ribbons-stock.jpg',
     stockTag: 'Ribbons EMPAQ'

@@ -3,7 +3,7 @@ export function footer() {
   <footer class="footer" id="nosotros"><div class="container footer-grid">
     <div><a class="brand footer-brand" href="#inicio"><img src="./assets/logos/empaq-simbolo-original.png" alt="" width="54" height="54"><span>EMPAQ</span></a>
       <p><span class="footer-legal">Empaques y Representaciones S. de R.L. de C.V.</span>Fabricante y convertidor de etiquetas adhesivas y soluciones de empaque industrial en Honduras.</p></div>
-    <div><h3>Enlaces</h3><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div>
+    <div><h3>Enlaces</h3><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a><a href="https://blog.kolau.com/es/entrevista-empaq-honduras/" target="_blank" rel="noopener noreferrer">Noticias</a></div>
     <div><h3>Productos</h3><a href="#productos" data-category-key="etiquetas">Etiquetas Adhesivas</a><a href="#productos" data-category-key="stretch">Película Strech Film</a><a href="#productos" data-category-key="cintas">Cintas de empaque</a><a href="#productos" data-category-key="papel-pos">Papel Térmico y POS</a><a href="#productos" data-category-key="impresoras">Impresoras</a><a href="#productos" data-category-key="ribbons">Ribbons Térmicos</a></div>
     <div><h3>Contáctanos</h3><a href="tel:+50499043670"><i data-lucide="phone"></i> +504 9904-3670</a>
       <a href="mailto:ventas@empaqhn.com"><i data-lucide="mail"></i> ventas@empaqhn.com</a>
